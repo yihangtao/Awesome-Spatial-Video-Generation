@@ -4,7 +4,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Updated](https://img.shields.io/badge/updated-September%202026-6c5ce7.svg)](#-news--updates)
+[![Updated](https://img.shields.io/badge/updated-October%202026-6c5ce7.svg)](#-news--updates)
 [![Star this repo](https://img.shields.io/badge/%E2%AD%90-Star_this_repo-yellow.svg)](https://github.com/yihangtao/Awesome-Generative-Reconstruction)
 
 **📜 A curated list of research that unifies generation and reconstruction for spatially consistent worlds.**<br>
@@ -44,6 +44,7 @@
 - [Generation-Guided 3D Reconstruction](#-generation-guided-3d-reconstruction)
 - [Generative Refinement of 3D Reconstructions](#-generative-refinement-of-3d-reconstructions)
 - [Foundation Models](#-foundation-models)
+- [Datasets](#datasets)
 - [Surveys, Benchmarks, and Related Collections](#surveys-benchmarks-and-related-collections)
 - [Contributing](#contributing)
 
@@ -120,7 +121,10 @@ These methods use reconstruction or geometric reasoning to improve generation. A
 
 ### Single Image
 
+- **InSpatio-World 1.5**, a depth- and camera-conditioned autoregressive world simulator supporting scene exploration from a single image, multiple images, a panorama, or video. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://inspatio.github.io/inspatio-world-1.5/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/inspatio/inspatio-world-v1.5)
 - **WorldTrace**, "Addressable Memory for Video World Models". [![arXiv](https://img.shields.io/badge/arXiv-2608.07408-b31b1b.svg)](https://arxiv.org/abs/2608.07408) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/sil/projects/WorldTrace/)
+- **WorldDirector**, "WorldDirector: Building Controllable World Simulators with Persistent Dynamic Memory". [![arXiv](https://img.shields.io/badge/arXiv-2607.02517-b31b1b.svg)](https://arxiv.org/abs/2607.02517) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worlddirector.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/pPetrichor/WorldDirector)
+- **MemLearner**, "MemLearner: Learning to Query Context Memory for Video World Models". [![arXiv](https://img.shields.io/badge/arXiv-2606.31734-b31b1b.svg)](https://arxiv.org/abs/2606.31734) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yujiwen.github.io/memlearner/)
 - **LSM-World**, "Latent Spatial Memory for Video World Models". [![arXiv](https://img.shields.io/badge/arXiv-2606.09828-b31b1b.svg)](https://arxiv.org/abs/2606.09828) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://microsoft.github.io/LatentSpatialMemory/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/microsoft/LatentSpatialMemory)
 - **ReMind**, "Teaching Video Generators to Remember: Eliciting Dynamic Memory for Out-of-Sight State Evolution". [![arXiv](https://img.shields.io/badge/arXiv-2605.25333-b31b1b.svg)](https://arxiv.org/abs/2605.25333) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://remind-applied.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/Applied-Intuition-Open-Source/ReMind)
 - [⭐️] **Lyra 2.0**, "Lyra 2.0: Explorable Generative 3D Worlds". [![arXiv](https://img.shields.io/badge/arXiv-2604.13036-b31b1b.svg)](https://arxiv.org/abs/2604.13036) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://nv-tlabs.github.io/Project-Lyra/)
@@ -136,8 +140,8 @@ These methods use reconstruction or geometric reasoning to improve generation. A
 - [⭐️] **VMem**, "VMem: Consistent Interactive Video Scene Generation with Surfel-Indexed View Memory". [![ICCV 2025](https://img.shields.io/badge/ICCV-2025-6f42c1.svg)](https://arxiv.org/abs/2506.18903) [![arXiv](https://img.shields.io/badge/arXiv-2506.18903-b31b1b.svg)](https://arxiv.org/abs/2506.18903) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://v-mem.github.io/)
 - **Spatial Memory**, "Video World Models with Long-term Spatial Memory". [![arXiv](https://img.shields.io/badge/arXiv-2506.05284-b31b1b.svg)](https://arxiv.org/abs/2506.05284) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://spmem.github.io/)
 - **Context-as-Memory**, "Context as Memory: Scene-Consistent Interactive Long Video Generation with Memory Retrieval". [![SIGGRAPH Asia 2025](https://img.shields.io/badge/SIGGRAPH_Asia-2025-6f42c1.svg)](https://arxiv.org/abs/2506.03141) [![arXiv](https://img.shields.io/badge/arXiv-2506.03141-b31b1b.svg)](https://arxiv.org/abs/2506.03141) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://context-as-memory.github.io/)
-- **WorldMem**, "WorldMem: Long-term Consistent World Simulation with Memory". [![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-6f42c1.svg)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/470629a47e2d65ce0606c40055df5d26-Abstract-Conference.html) [![arXiv](https://img.shields.io/badge/arXiv-2504.12369-b31b1b.svg)](https://arxiv.org/abs/2504.12369) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xizaoqu.github.io/worldmem/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/xizaoqu/WorldMem)
 - **Uni3C**, "Uni3C: Unifying Precisely 3D-Enhanced Camera and Human Motion Controls for Video Generation". [![SIGGRAPH Asia 2025](https://img.shields.io/badge/SIGGRAPH_Asia-2025-6f42c1.svg)](https://doi.org/10.1145/3757377.3763842) [![arXiv](https://img.shields.io/badge/arXiv-2504.14899-b31b1b.svg)](https://arxiv.org/abs/2504.14899) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://ewrfcas.github.io/Uni3C/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/alibaba-damo-academy/Uni3C)
+- **WorldMem**, "WorldMem: Long-term Consistent World Simulation with Memory". [![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-6f42c1.svg)](https://proceedings.neurips.cc/paper_files/paper/2025/hash/470629a47e2d65ce0606c40055df5d26-Abstract-Conference.html) [![arXiv](https://img.shields.io/badge/arXiv-2504.12369-b31b1b.svg)](https://arxiv.org/abs/2504.12369) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://xizaoqu.github.io/worldmem/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/xizaoqu/WorldMem)
 - **I2V3D**, "I2V3D: Controllable image-to-video generation with 3D guidance". [![ICCV 2025](https://img.shields.io/badge/ICCV-2025-6f42c1.svg)](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_I2V3D_Controllable_Image-to-video_Generation_with_3D_Guidance_ICCV_2025_paper.html) [![arXiv](https://img.shields.io/badge/arXiv-2503.09733-b31b1b.svg)](https://arxiv.org/abs/2503.09733) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://bestzzhang.github.io/I2V3D/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/bestzzhang/I2V3D_code)
 - **Diffusion as Shader**, "Diffusion as Shader: 3D-aware Video Diffusion for Versatile Video Generation Control". [![arXiv](https://img.shields.io/badge/arXiv-2501.03847-b31b1b.svg)](https://arxiv.org/abs/2501.03847) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://igl-hkust.github.io/das/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/IGL-HKUST/DiffusionAsShader)
 - **DimensionX**, "DimensionX: Create Any 3D and 4D Scenes from a Single Image with Controllable Video Diffusion". [![ICCV 2025](https://img.shields.io/badge/ICCV-2025-6f42c1.svg)](https://arxiv.org/abs/2411.04928) [![arXiv](https://img.shields.io/badge/arXiv-2411.04928-b31b1b.svg)](https://arxiv.org/abs/2411.04928) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://chenshuo20.github.io/DimensionX/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/wenqsun/DimensionX)
@@ -160,6 +164,7 @@ These methods use reconstruction or geometric reasoning to improve generation. A
 
 ### Video
 
+- **Meridian**, "Meridian: A new perspective on space and time". [![Website](https://img.shields.io/badge/Website-Link-blue)](https://huggingface.co/Viggle/Meridian)
 - **World in World**, "World in World: Explore the World with World Models". [![arXiv](https://img.shields.io/badge/arXiv-2609.11548-b31b1b.svg)](https://arxiv.org/abs/2609.11548) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://chenxi-song.github.io/worldinworld/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/Westlake-AGI-Lab/WorldinWorld)
 - **Closing the Loop**, "Closing the Loop: Training-Free Revisit Consistency for Autoregressive Generative Rendering". [![arXiv](https://img.shields.io/badge/arXiv-2607.21848-b31b1b.svg)](https://arxiv.org/abs/2607.21848) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wenchao-m.github.io/ClosetheLoop.github.io/)
 - **PE-Field 4D**, "PE-Field 4D: Video Generation Models as Canvas". [![SIGGRAPH Asia 2026](https://img.shields.io/badge/SIGGRAPH_Asia-2026-6f42c1.svg)](https://arxiv.org/abs/2607.15667) [![arXiv](https://img.shields.io/badge/arXiv-2607.15667-b31b1b.svg)](https://arxiv.org/abs/2607.15667) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/MTLab/PE-Field)
@@ -270,6 +275,12 @@ These pretrained backbones and broadly reusable models provide video priors or g
 - **MASt3R**, "Grounding Image Matching in 3D with MASt3R". [![ECCV 2024](https://img.shields.io/badge/ECCV-2024-6f42c1.svg)](https://eccv.ecva.net/virtual/2024/poster/523) [![arXiv](https://img.shields.io/badge/arXiv-2406.09756-b31b1b.svg)](https://arxiv.org/abs/2406.09756) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/naver/mast3r)
 - **Depth Anything V2**, "Depth Anything V2". [![arXiv](https://img.shields.io/badge/arXiv-2406.09414-b31b1b.svg)](https://arxiv.org/abs/2406.09414) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/DepthAnything/Depth-Anything-V2)
 - **DUSt3R**, "DUSt3R: Geometric 3D Vision Made Easy". [![CVPR 2024](https://img.shields.io/badge/CVPR-2024-6f42c1.svg)](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_DUSt3R_Geometric_3D_Vision_Made_Easy_CVPR_2024_paper.html) [![arXiv](https://img.shields.io/badge/arXiv-2312.14132-b31b1b.svg)](https://arxiv.org/abs/2312.14132) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/naver/dust3r)
+
+## Datasets
+
+Scene datasets supporting spatially consistent generation, novel-view synthesis, and 3D reconstruction. These are enabling resources, not methods in the three core task categories above.
+
+- **DL3DV-10K**, "DL3DV-10K: A Large-Scale Scene Dataset for Deep Learning-based 3D Vision". [![CVPR 2024](https://img.shields.io/badge/CVPR-2024-6f42c1.svg)](https://openaccess.thecvf.com/content/CVPR2024/html/Ling_DL3DV-10K_A_Large-Scale_Scene_Dataset_for_Deep_Learning-based_3D_Vision_CVPR_2024_paper.html) [![arXiv](https://img.shields.io/badge/arXiv-2312.16256-b31b1b.svg)](https://arxiv.org/abs/2312.16256) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://dl3dv-10k.github.io/DL3DV-10K/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/DL3DV-10K/Dataset)
 
 ## Surveys, Benchmarks, and Related Collections
 
