@@ -11,7 +11,7 @@
 *Tracking how video diffusion, explicit 3D/4D geometry, spatial memory, and coding/VLM agents converge to build coherent worlds.*
 
 <p align="center">
-  <img src="assets/hero.png" alt="Camera views, 3D layouts, spatial video trajectories, and 3D Gaussians converging into a coherent world" width="100%">
+  <img src="assets/hero-v2.jpg" alt="Camera views, 3D layouts, spatial video trajectories, and 3D Gaussians converging into a coherent world" width="100%">
 </p>
 
 </div>
@@ -95,7 +95,7 @@ Each paper is assigned to **one primary technical route** according to its core 
 | **3. Agentic World Generation** | **Agent & Code-Driven** (`Agent / Code ⇄ 3D / Video`)<br>Composable/editable 3D worlds, agentic long video, or code worlds | Agentic Video & Tool Planning · Agentic 3D Synthesis & Editing · Code-to-Video & Programmatic Worlds |
 
 <p align="center">
-  <img src="assets/taxonomy-overview.png" alt="Three technical routes of spatial video and world generation: Spatial Video Generation, Generative 3D/4D Reconstruction, and Agentic World Generation" width="100%">
+  <img src="assets/taxonomy-v2.png" alt="Three technical routes of spatial video and world generation: Spatial Video Generation, Generative 3D/4D Reconstruction, and Agentic World Generation" width="100%">
 </p>
 
 *The three technical routes organize spatial generation by primary output paradigm and information flow, supported by shared world/video backbones, geometry models, and public benchmarks.*
