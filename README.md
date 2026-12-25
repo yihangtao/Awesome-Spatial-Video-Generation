@@ -1,13 +1,13 @@
 <div align="center">
 
-# 🌐 Awesome Generative Reconstruction
+# 🌐 Awesome Spatial Video Generation
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Updated](https://img.shields.io/badge/updated-October%202026-6c5ce7.svg)](#-news--updates)
-[![Star this repo](https://img.shields.io/badge/%E2%AD%90-Star_this_repo-yellow.svg)](https://github.com/yihangtao/Awesome-Generative-Reconstruction)
+[![Updated](https://img.shields.io/badge/updated-December%202026-6c5ce7.svg)](#-news--updates)
+[![Star this repo](https://img.shields.io/badge/%E2%AD%90-Star_this_repo-yellow.svg)](https://github.com/yihangtao/Awesome-Spatial-Video-Generation)
 
-**📜 A curated list of research that unifies generation and reconstruction for spatially consistent worlds.**<br>
+**📜 A curated list of spatial video generation, generative reconstruction, and spatially consistent world models.**<br>
 *From 3D-guided video generation to generation-guided reconstruction and post-reconstruction refinement.*
 
 <p align="center">
@@ -22,6 +22,8 @@
 
 ## 🚩 News & Updates
 
+🚀 **[2026-12-25] Rebranded & Q4 2026 expansion** — Renamed to **Awesome Spatial Video Generation** (covering spatial video generation, generative reconstruction, and persistent world models) and added 25 verified papers from Oct–Dec 2026.
+
 🔥 **[2026-09-11] Pipeline-aware taxonomy** — Reorganized the collection by how geometry and generation interact: **3D-guided video generation**, **generation-guided 3D reconstruction**, and **generative refinement after reconstruction**.
 
 📚 **[2026-09-09] Expanded reading list** — Added influential open world systems, recent top-venue papers, and dedicated survey resources.
@@ -30,7 +32,7 @@
 
 💡 **[Ongoing] Community Contributions Welcome** — Found a missing paper, project page, code release, or incorrect venue? Please open an issue or submit a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry format.
 
-⭐ **[Ongoing] Support This Project** — If this collection is useful, please [star the repository](https://github.com/yihangtao/Awesome-Generative-Reconstruction) and share it with the community.
+⭐ **[Ongoing] Support This Project** — If this collection is useful, please [star the repository](https://github.com/yihangtao/Awesome-Spatial-Video-Generation) and share it with the community.
 
 ---
 
@@ -76,6 +78,8 @@ Pure text-to-video generation, conventional dense-view reconstruction without a 
 
 The following systems illustrate how industry and large open-source efforts are turning spatial generation into products, research platforms, or reusable foundation models. Inclusion here does not imply that every system exposes an explicit 3D representation; systems such as MiniMax H3 are listed as influential multimodal generation foundations adjacent to generative reconstruction. Systems are ordered by their first official public release.
 
+- **World Labs — Martel**, a persistent 3D world generator that turns a single image into large-scale explicit 3D Gaussian or PBR-mesh worlds with layout tiling and editing. [![arXiv](https://img.shields.io/badge/arXiv-2612.35454-b31b1b.svg)](https://arxiv.org/abs/2612.35454) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worldlabs.ai/blog/martel)
+- **Tencent Hunyuan — Hy-World 3**, a multimodal world model advancing HY-World 2.0 toward high-resolution, large-scale, and agent-editable 3D world generation by coupling visual synthesis, reconstruction, and scene composition. [![arXiv](https://img.shields.io/badge/arXiv-2612.34622-b31b1b.svg)](https://arxiv.org/abs/2612.34622) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://3d-models.hunyuan.tencent.com/world/) [![Demo](https://img.shields.io/badge/Demo-Hunyuan3D-orange)](https://3d.hunyuan.tencent.com/sceneTo3D)
 - **World Labs — Atlas**, an omni world model spanning camera-controlled generation, explicit spatial reconstruction, and space-time simulation through a shared spatial context. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.worldlabs.ai/blog/atlas) [![Access](https://img.shields.io/badge/Access-Early_Access-orange)](https://www.worldlabs.ai/blog/atlas)
 - **MiniMax AI — MiniMax H3**, an open general-purpose multimodal video system supporting text, image, video, and audio context with native audio-video generation. It is an adjacent video foundation rather than an explicit reconstruction model. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.minimax.io/blog/minimax-h3) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/MiniMax-AI/MiniMax-H3) [![Demo](https://img.shields.io/badge/Demo-Hailuo-orange)](https://hailuoai.video/)
 - **Tencent Hunyuan — HY-World 2.0**, an open multimodal family for reconstructing, generating, and simulating 3D worlds from text, images, and video. [![arXiv](https://img.shields.io/badge/arXiv-2604.14268-b31b1b.svg)](https://arxiv.org/abs/2604.14268) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/Tencent-Hunyuan/HY-World-2.0)
@@ -121,6 +125,18 @@ These methods use reconstruction or geometric reasoning to improve generation. A
 
 ### Single Image
 
+- **MemAnchor**, "MemAnchor: Memory-Anchored Denoising for Video World Models". [![arXiv](https://img.shields.io/badge/arXiv-2612.40151-b31b1b.svg)](https://arxiv.org/abs/2612.40151)
+- **WorldVerse**, "WorldVerse: Any Views To Compose, One World To Traverse". [![arXiv](https://img.shields.io/badge/arXiv-2612.39578-b31b1b.svg)](https://arxiv.org/abs/2612.39578) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://world-verse.github.io)
+- **Spatial Memory Codec**, "Learning a Spatial Memory Codec for Video World Models". [![ICLR 2027](https://img.shields.io/badge/ICLR-2027-6f42c1.svg)](https://arxiv.org/abs/2612.36761) [![arXiv](https://img.shields.io/badge/arXiv-2612.36761-b31b1b.svg)](https://arxiv.org/abs/2612.36761) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://aslyansky-m.github.io/spatial-memory-codec/)
+- **MemoryRoPE**, "MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation". [![arXiv](https://img.shields.io/badge/arXiv-2612.35659-b31b1b.svg)](https://arxiv.org/abs/2612.35659) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://yangyangxu0.github.io/MemoryRoPE/)
+- **Atlas**, "Atlas: Persistent Spatial Memory for Map-Grounded World Generation". [![arXiv](https://img.shields.io/badge/arXiv-2612.35528-b31b1b.svg)](https://arxiv.org/abs/2612.35528) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://odysseyml.github.io/atlas/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/odysseyml/atlas)
+- **Synchro**, "Synchro: Learning a Unified Video World Model with View-Time Autoregression". [![arXiv](https://img.shields.io/badge/arXiv-2612.04228-b31b1b.svg)](https://arxiv.org/abs/2612.04228) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://synchro-world-model.github.io/)
+- **IndoorMem**, "IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds". [![arXiv](https://img.shields.io/badge/arXiv-2611.35610-b31b1b.svg)](https://arxiv.org/abs/2611.35610) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://riga2.github.io/indoormem/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/Riga2/IndoorMem)
+- **SPARC**, "SPARC: Geometry-Guided Attention Pruning for Long-Horizon Camera-Controlled Video Generation". [![arXiv](https://img.shields.io/badge/arXiv-2611.34064-b31b1b.svg)](https://arxiv.org/abs/2611.34064) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://zju3dv.github.io/SPARC/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/zju3dv/SPARC)
+- **VivaWorld**, "VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors". [![arXiv](https://img.shields.io/badge/arXiv-2611.33591-b31b1b.svg)](https://arxiv.org/abs/2611.33591) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/sil/projects/vivaworld/)
+- **Lyris**, "Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory". [![arXiv](https://img.shields.io/badge/arXiv-2611.31239-b31b1b.svg)](https://arxiv.org/abs/2611.31239) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/sil/projects/lyris/)
+- **ENGRAM**, "ENGRAM: Reliability-Weighted Latent Fusion and Occlusion-Aware Layered Readout for Video World Models". [![arXiv](https://img.shields.io/badge/arXiv-2611.28136-b31b1b.svg)](https://arxiv.org/abs/2611.28136) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wchkoutian.github.io/engram-website/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/wchkoutian/Engram-release)
+- **L3G-World**, "L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory". [![arXiv](https://img.shields.io/badge/arXiv-2610.40614-b31b1b.svg)](https://arxiv.org/abs/2610.40614) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://cvlab-kaist.github.io/L3G-World/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/cvlab-kaist/L3G-World)
 - **InSpatio-World 1.5**, a depth- and camera-conditioned autoregressive world simulator supporting scene exploration from a single image, multiple images, a panorama, or video. [![Website](https://img.shields.io/badge/Website-Link-blue)](https://inspatio.github.io/inspatio-world-1.5/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/inspatio/inspatio-world-v1.5)
 - **WorldTrace**, "Addressable Memory for Video World Models". [![arXiv](https://img.shields.io/badge/arXiv-2608.07408-b31b1b.svg)](https://arxiv.org/abs/2608.07408) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.nvidia.com/labs/sil/projects/WorldTrace/)
 - **WorldDirector**, "WorldDirector: Building Controllable World Simulators with Persistent Dynamic Memory". [![arXiv](https://img.shields.io/badge/arXiv-2607.02517-b31b1b.svg)](https://arxiv.org/abs/2607.02517) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worlddirector.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/pPetrichor/WorldDirector)
@@ -153,6 +169,8 @@ These methods use reconstruction or geometric reasoning to improve generation. A
 
 ### Sparse Images
 
+- **WorldTour**, "Tour the World Using Internet Photos". [![arXiv](https://img.shields.io/badge/arXiv-2612.25140-b31b1b.svg)](https://arxiv.org/abs/2612.25140) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://tour-the-world.net/)
+- **Surround**, "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning". [![arXiv](https://img.shields.io/badge/arXiv-2612.22924-b31b1b.svg)](https://arxiv.org/abs/2612.22924) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://facebookresearch.github.io/surround/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/facebookresearch/surround)
 - **RoGe**, "RoGe: Novel View Synthesis via End-to-End Implicit Reconstruction and Generation". [![arXiv](https://img.shields.io/badge/arXiv-2609.02847-b31b1b.svg)](https://arxiv.org/abs/2609.02847) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://roge.github.io/)
 - **FrameCrafter**, "Novel View Synthesis as Video Completion". [![ECCV 2026](https://img.shields.io/badge/ECCV-2026-6f42c1.svg)](https://arxiv.org/abs/2604.08500) [![arXiv](https://img.shields.io/badge/arXiv-2604.08500-b31b1b.svg)](https://arxiv.org/abs/2604.08500) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://frame-crafter.github.io/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/szqwu/FrameCrafter)
 - **CineScene**, "CineScene: Implicit 3D as Effective Scene Representation for Cinematic Video Generation". [![CVPR 2026](https://img.shields.io/badge/CVPR-2026-6f42c1.svg)](https://karine-huang.github.io/CineScene/) [![arXiv](https://img.shields.io/badge/arXiv-2602.06959-b31b1b.svg)](https://arxiv.org/abs/2602.06959) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://karine-huang.github.io/CineScene/)
@@ -164,6 +182,10 @@ These methods use reconstruction or geometric reasoning to improve generation. A
 
 ### Video
 
+- **Camsistency**, "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing". [![arXiv](https://img.shields.io/badge/arXiv-2612.37715-b31b1b.svg)](https://arxiv.org/abs/2612.37715) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://galfiebelman.github.io/camsistency/)
+- **Holo4D**, "Holo4D: Holistic 4D Reconstruction as Geometric Control for Video Diffusion". [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-6f42c1.svg)](https://arxiv.org/abs/2610.25276) [![arXiv](https://img.shields.io/badge/arXiv-2610.25276-b31b1b.svg)](https://arxiv.org/abs/2610.25276) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://nirvanalan.github.io/projects/holo4d/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/NIRVANALAN/Holo4D)
+- **Demiurge**, "Demiurge: Forging Navigable 4D Worlds via Autoregressive Video Rerendering". [![arXiv](https://img.shields.io/badge/arXiv-2610.14685-b31b1b.svg)](https://arxiv.org/abs/2610.14685) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://hanxinzhu-lab.github.io/demiurge_project_page/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/HanxinZhu-lab/Demiurge)
+- **ChronoWorld**, "ChronoWorld: Camera-Controlled Consistent 4D World Generation via Spatiotemporal Cues and Geometric Reflections". [![arXiv](https://img.shields.io/badge/arXiv-2610.06687-b31b1b.svg)](https://arxiv.org/abs/2610.06687)
 - **Meridian**, "Meridian: A new perspective on space and time". [![Website](https://img.shields.io/badge/Website-Link-blue)](https://huggingface.co/Viggle/Meridian)
 - **World in World**, "World in World: Explore the World with World Models". [![arXiv](https://img.shields.io/badge/arXiv-2609.11548-b31b1b.svg)](https://arxiv.org/abs/2609.11548) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://chenxi-song.github.io/worldinworld/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/Westlake-AGI-Lab/WorldinWorld)
 - **Closing the Loop**, "Closing the Loop: Training-Free Revisit Consistency for Autoregressive Generative Rendering". [![arXiv](https://img.shields.io/badge/arXiv-2607.21848-b31b1b.svg)](https://arxiv.org/abs/2607.21848) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://wenchao-m.github.io/ClosetheLoop.github.io/)
@@ -176,12 +198,14 @@ These methods reverse the information flow: a pretrained image or video generato
 
 ### Single Image
 
+- **Martel**, "Martel: A Persistent 3D World Generator". [![arXiv](https://img.shields.io/badge/arXiv-2612.35454-b31b1b.svg)](https://arxiv.org/abs/2612.35454) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://worldlabs.ai/blog/martel)
 - **Scene Splatter**, "Scene Splatter: Momentum 3D Scene Generation from Single Image with Video Diffusion Model". [![CVPR 2025](https://img.shields.io/badge/CVPR-2025-6f42c1.svg)](https://openaccess.thecvf.com/content/CVPR2025/html/Zhang_Scene_Splatter_Momentum_3D_Scene_Generation_from_Single_Image_with_CVPR_2025_paper.html) [![arXiv](https://img.shields.io/badge/arXiv-2504.02764-b31b1b.svg)](https://arxiv.org/abs/2504.02764)
 - **WonderWorld**, "WonderWorld: Interactive 3D Scene Generation from a Single Image". [![CVPR 2025](https://img.shields.io/badge/CVPR-2025-6f42c1.svg)](https://openaccess.thecvf.com/content/CVPR2025/html/Yu_WonderWorld_Interactive_3D_Scene_Generation_from_a_Single_Image_CVPR_2025_paper.html) [![arXiv](https://img.shields.io/badge/arXiv-2406.09394-b31b1b.svg)](https://arxiv.org/abs/2406.09394)
 - **SGAM**, "Building a Virtual 3D World through Simultaneous Generation and Mapping". [![NeurIPS 2022](https://img.shields.io/badge/NeurIPS-2022-6f42c1.svg)](https://proceedings.neurips.cc/paper_files/paper/2022/hash/8ae9cf363ea625161f885b798c1f1f78-Abstract-Conference.html)
 
 ### Sparse Images
 
+- **WorldRecon**, "WorldRecon: Generative Multi-View Mesh Reconstruction for Large-Scale 3D World". [![arXiv](https://img.shields.io/badge/arXiv-2610.18846-b31b1b.svg)](https://arxiv.org/abs/2610.18846) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://kszpxxzmc.github.io/WorldRecon-website/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/kszpxxzmc/WorldRecon)
 - **SPAR3S**, "Sparse Auto-Regressive Modeling for Scene Generation from Multi-View Images". [![arXiv](https://img.shields.io/badge/arXiv-2609.03931-b31b1b.svg)](https://arxiv.org/abs/2609.03931)
 - **PixWorld**, "PixWorld: Unifying 3D Scene Generation and Reconstruction in Pixel Space". [![arXiv](https://img.shields.io/badge/arXiv-2607.05373-b31b1b.svg)](https://arxiv.org/abs/2607.05373) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://sensengao.github.io/PixWorld/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/SensenGao/PixWorld)
 - **VidSplat**, "VidSplat: Gaussian Splatting Reconstruction with Geometry-Guided Video Diffusion Priors". [![SIGGRAPH 2026](https://img.shields.io/badge/SIGGRAPH-2026-6f42c1.svg)](https://arxiv.org/abs/2605.11424) [![arXiv](https://img.shields.io/badge/arXiv-2605.11424-b31b1b.svg)](https://arxiv.org/abs/2605.11424)
@@ -200,6 +224,8 @@ These methods reverse the information flow: a pretrained image or video generato
 
 ### Video
 
+- **Truth from Dreams**, "Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting". [![arXiv](https://img.shields.io/badge/arXiv-2612.12859-b31b1b.svg)](https://arxiv.org/abs/2612.12859)
+- **VG3R**, "VG3R: Video Generation Model for Feed-Forward 3D Reconstruction". [![arXiv](https://img.shields.io/badge/arXiv-2611.28520-b31b1b.svg)](https://arxiv.org/abs/2611.28520) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/KTH-RPL/VG3R)
 - **ViDAR**, "ViDAR: Video Diffusion-Aware 4D Reconstruction From Monocular Inputs". [![NeurIPS 2025](https://img.shields.io/badge/NeurIPS-2025-6f42c1.svg)](https://arxiv.org/abs/2506.18792) [![arXiv](https://img.shields.io/badge/arXiv-2506.18792-b31b1b.svg)](https://arxiv.org/abs/2506.18792) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://vidar-4d.github.io/)
 - **Geo4D**, "Geo4D: Leveraging Video Generators for Geometric 4D Scene Reconstruction". [![ICCV 2025](https://img.shields.io/badge/ICCV-2025-6f42c1.svg)](https://arxiv.org/abs/2504.07961) [![arXiv](https://img.shields.io/badge/arXiv-2504.07961-b31b1b.svg)](https://arxiv.org/abs/2504.07961)
 - **DreamDrive**, "DreamDrive: Generative 4D Scene Modeling from Street View Images". [![ICRA 2025](https://img.shields.io/badge/ICRA-2025-6f42c1.svg)](https://arxiv.org/abs/2501.00601) [![arXiv](https://img.shields.io/badge/arXiv-2501.00601-b31b1b.svg)](https://arxiv.org/abs/2501.00601) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/NVlabs/DreamDrive)
@@ -208,6 +234,8 @@ These methods reverse the information flow: a pretrained image or video generato
 
 ### Text / Multimodal
 
+- **Hy-World 3**, "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation". [![arXiv](https://img.shields.io/badge/arXiv-2612.34622-b31b1b.svg)](https://arxiv.org/abs/2612.34622) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://3d-models.hunyuan.tencent.com/world/)
+- **WorldWithin**, "WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors". [![arXiv](https://img.shields.io/badge/arXiv-2612.16406-b31b1b.svg)](https://arxiv.org/abs/2612.16406) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://lynne2k.github.io/WorldWithin/)
 - **Latent-to-4D**, "Beyond Pixels: From Video Priors to 4D Worlds". [![arXiv](https://img.shields.io/badge/arXiv-2608.10744-b31b1b.svg)](https://arxiv.org/abs/2608.10744)
 - [⭐️] **HY-World 2.0**, "HY-World 2.0: A Multi-Modal World Model for Reconstructing, Generating, and Simulating 3D Worlds". [![arXiv](https://img.shields.io/badge/arXiv-2604.14268-b31b1b.svg)](https://arxiv.org/abs/2604.14268) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/Tencent-Hunyuan/HY-World-2.0)
 - **WorldGen**, "WorldGen: From Text to Traversable and Interactive 3D Worlds". [![CVPR 2026](https://img.shields.io/badge/CVPR-2026-6f42c1.svg)](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_WorldGen_From_Text_to_Traversable_and_Interactive_3D_Worlds_CVPR_2026_paper.html) [![arXiv](https://img.shields.io/badge/arXiv-2511.16825-b31b1b.svg)](https://arxiv.org/abs/2511.16825)
@@ -229,6 +257,7 @@ These methods begin with an existing 3D reconstruction or its rendered buffers a
 
 ### Reconstructed Renderings
 
+- **GeoFix**, "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion". [![arXiv](https://img.shields.io/badge/arXiv-2612.08438-b31b1b.svg)](https://arxiv.org/abs/2612.08438) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://tanushreebanerjee.github.io/geofix/)
 - **FixAnything**, "FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors". [![ECCV 2026](https://img.shields.io/badge/ECCV-2026-6f42c1.svg)](https://arxiv.org/abs/2608.23549) [![arXiv](https://img.shields.io/badge/arXiv-2608.23549-b31b1b.svg)](https://arxiv.org/abs/2608.23549) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://fix-anything.github.io/)
 - **GaussVid**, "GaussVid: Sparse-View Gaussian Splatting with 3D-Aware Video Diffusion Priors". [![arXiv](https://img.shields.io/badge/arXiv-2608.21849-b31b1b.svg)](https://arxiv.org/abs/2608.21849) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/Xinhui-99/GaussVid)
 - **GaussFusion**, "GaussFusion: Improving 3D Reconstruction in the Wild with A Geometry-Informed Video Generator". [![CVPR 2026](https://img.shields.io/badge/CVPR-2026-6f42c1.svg)](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_GaussFusion_Improving_3D_Reconstruction_in_the_Wild_with_A_Geometry-Informed_CVPR_2026_paper.html) [![arXiv](https://img.shields.io/badge/arXiv-2603.25053-b31b1b.svg)](https://arxiv.org/abs/2603.25053) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://research.zhuliyuan.net/projects/GaussFusion/)

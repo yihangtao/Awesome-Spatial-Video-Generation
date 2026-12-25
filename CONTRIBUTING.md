@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping improve **Awesome Generative Reconstruction**. Papers, code releases, project pages, corrected venue information, and constructive taxonomy suggestions are welcome.
+Thank you for helping improve **Awesome Spatial Video Generation**. Papers, code releases, project pages, corrected venue information, and constructive taxonomy suggestions are welcome.
 
 ## Inclusion checklist
 
