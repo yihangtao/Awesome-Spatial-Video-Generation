@@ -56,11 +56,11 @@ Verify every factual field from primary sources (official proceedings, arXiv abs
 
 ## Ordering & Format Rules
 
-- Within every subsection, order entries **newest-first by arXiv v1 submission date** (or first official public release date if no arXiv). Never use a later revision date to move a paper upward.
-- One line per paper, badge order: `Venue`, `arXiv`, `Website`, `Code` (omit unavailable badges):
+- Within every subsection table, order rows **newest-first by arXiv v1 submission date** (or first official public release date if no arXiv). Never use a later revision date to move a paper upward.
+- Use one 4-column Markdown table row per paper (`| Date / Venue | Method | Paper Title | Links |`) with compact `flat-square` badges in order `arXiv`, `Web`, `Code` (omit unavailable badges):
 
 ```markdown
-- **Method**, "Exact Full Paper Title". [![Venue YEAR](https://img.shields.io/badge/Venue-YEAR-6f42c1.svg)](official venue URL) [![arXiv](https://img.shields.io/badge/arXiv-YYMM.NNNNN-b31b1b.svg)](https://arxiv.org/abs/YYMM.NNNNN) [![Website](https://img.shields.io/badge/Website-Link-blue)](official project URL) [![Code](https://img.shields.io/badge/Code-GitHub-green)](official code URL)
+| `2026-12` [![ICLR 2027](https://img.shields.io/badge/ICLR%202027-6d28d9?style=flat-square)](official venue URL) | **Method** | Exact Full Paper Title | [![arXiv](https://img.shields.io/badge/2612.NNNNN-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.NNNNN) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](official project URL) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](official code URL) |
 ```
 
 - Do not add ⭐️ without explicit maintainer direction.
