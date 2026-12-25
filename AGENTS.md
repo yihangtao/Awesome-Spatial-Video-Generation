@@ -15,9 +15,9 @@ Accuracy and scope discipline take priority over list size. Do not add a work me
 
 An included core paper or system must satisfy at least one of the three route definitions:
 
-- **Route 1 — Spatial Video Generation:** Video/world diffusion or autoregressive generation is materially coupled with 3D/4D geometry, camera control, or persistent spatial memory to synthesize spatially consistent videos, novel-view trajectories, 360° videos, or 4D rerenderings.
-- **Route 2 — Generative 3D / 4D Reconstruction:** Image/video generative priors or post-reconstruction refiners are materially coupled with 3D/4D reconstruction to output reusable explicit scenes (3DGS, NeRF, meshes, PBR worlds, 4DGS) or repaired 3D renderings.
-- **Route 3 — Agentic World Generation:** LLM/VLM planners, coding agents, tool loops, or executable scene programs materially drive 3D scene synthesis/editing, code-to-video rendering, or agentic long-horizon spatial video generation.
+- **Route 1 (Spatial Video Generation):** Video/world diffusion or autoregressive generation is materially coupled with 3D/4D geometry, camera control, or persistent spatial memory to synthesize spatially consistent videos, novel-view trajectories, 360° videos, or 4D rerenderings.
+- **Route 2 (Generative 3D / 4D Reconstruction):** Image/video generative priors or post-reconstruction refiners are materially coupled with 3D/4D reconstruction to output reusable explicit scenes (3DGS, NeRF, meshes, PBR worlds, 4DGS) or repaired 3D renderings.
+- **Route 3 (Agentic World Generation):** LLM/VLM planners, coding agents, tool loops, or executable scene programs materially drive 3D scene synthesis/editing, code-to-video rendering, or agentic long-horizon spatial video generation.
 
 Exclude pure text-to-image/video generation without spatial/geometric/world coupling, conventional dense-view reconstruction without a generative component, pure robotics low-level manipulation/control policies without visual world generation, standalone depth/pose estimation, and generic image restoration detached from 3D scenes.
 
@@ -64,4 +64,5 @@ Verify every factual field from primary sources (official proceedings, arXiv abs
 ```
 
 - Do not add ⭐️ without explicit maintainer direction.
+- **Punctuation & Style Rule:** Avoid decorative or special punctuation in repository Markdown prose, including middle-dot separators, semicolons, em/en dashes, curly quotes, and Unicode arrows. Use standard ASCII punctuation (commas, colons, periods, parentheses, and `|` for navigation bars) instead.
 - Run `git diff --check`, verify no duplicate arXiv IDs across the 3 core routes, and verify balanced Markdown brackets before committing.

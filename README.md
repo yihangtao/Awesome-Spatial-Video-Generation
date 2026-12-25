@@ -9,20 +9,20 @@
 [![Star this repo](https://img.shields.io/badge/%E2%AD%90-Star_Repo-eab308?style=flat-square)](https://github.com/yihangtao/Awesome-Spatial-Video-Generation)
 
 **A curated bibliography of Spatial Video Generation, Generative 3D/4D Reconstruction, and Agentic World Generation.**<br>
-*Organized by technical route & mechanism · Newest-first by arXiv v1 release date · Updated daily.*
+*Organized by technical route and mechanism, ordered newest-first by arXiv v1 release date, and updated daily.*
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/yihangtao/Awesome-Spatial-Video-Generation@main/assets/hero-v2.jpg" alt="Camera views, 3D layouts, spatial video trajectories, and 3D Gaussians converging into a coherent world" width="100%">
 </p>
 
 <p>
-  <a href="#-industry--frontier-systems">🏢 Frontier Systems</a> ·
-  <a href="#-taxonomy">🧭 Taxonomy</a> ·
-  <a href="#-1-spatial-video-generation">🎥 Spatial Video</a> ·
-  <a href="#-2-generative-3d--4d-reconstruction">🏗️ Gen. Reconstruction</a> ·
-  <a href="#-3-agentic-world-generation">🤖 Agentic Worlds</a> ·
-  <a href="#-foundation-models">🧱 Foundations</a> ·
-  <a href="#-benchmarks--datasets">📊 Benchmarks</a> ·
+  <a href="#-industry--frontier-systems">🏢 Frontier Systems</a> |
+  <a href="#-taxonomy">🧭 Taxonomy</a> |
+  <a href="#-1-spatial-video-generation">🎥 Spatial Video</a> |
+  <a href="#-2-generative-3d--4d-reconstruction">🏗️ Gen. Reconstruction</a> |
+  <a href="#-3-agentic-world-generation">🤖 Agentic Worlds</a> |
+  <a href="#-foundation-models">🧱 Foundations</a> |
+  <a href="#-benchmarks--datasets">📊 Benchmarks</a> |
   <a href="#-surveys--related-collections">📚 Surveys</a>
 </p>
 
@@ -32,14 +32,14 @@
 
 ## 🚩 News & Updates
 
-- **2026-12-25** — Reorganized into **three technical routes** (**Spatial Video Generation**, **Generative 3D/4D Reconstruction**, **Agentic World Generation**), redesigned visuals & clean table layout, added **World Labs Atlas (`2612.12474`) & Martel**, **Agentic 3D / Code-to-Video**, **Public Benchmarks**, and launched the live **[Daily AI & Spatial Radar Blog](https://yihangtao.github.io/blog/)**.
+- **2026-12-25:** Reorganized into **three technical routes** (**Spatial Video Generation**, **Generative 3D/4D Reconstruction**, **Agentic World Generation**), redesigned visuals and clean table layout, added **World Labs Atlas (`2612.12474`) & Martel**, **Agentic 3D / Code-to-Video**, **Public Benchmarks**, and launched the live **[Daily AI & Spatial Radar Blog](https://yihangtao.github.io/blog/)**.
 
 <details>
 <summary>Previous release notes & contribution guide</summary>
 
-- **2026-09-11** — Reorganized the collection by how geometry and generation interact.
-- **2026-09-02** — Initial release of the curated bibliography.
-- **Legend** — Venue badges are included only when verified from primary sources; ⭐️ is reserved sparingly for established, field-shaping works. See [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md).
+- **2026-09-11:** Reorganized the collection by how geometry and generation interact.
+- **2026-09-02:** Initial release of the curated bibliography.
+- **Legend:** Venue badges are included only when verified from primary sources, and ⭐️ is reserved sparingly for established, field-shaping works. See [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md).
 
 </details>
 
@@ -49,14 +49,14 @@
 
 | System | Highlights | Links |
 | :--- | :--- | :--- |
-| **World Labs — Martel** | a persistent 3D world generator extending Atlas to turn a single image into large-scale explicit 3D Gaussians or PBR meshes (80 m blocks) with layout tiling and 3D outpainting | [![arXiv](https://img.shields.io/badge/2612.35454-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.35454) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://worldlabs.ai/blog/martel) |
-| **Tencent Hunyuan — Hy-World 3** | a multimodal world model advancing HY-World 2.0 toward high-resolution, large-scale, and coding-agent-editable 3D world generation through unified generator, reconstructor, and composer modules | [![arXiv](https://img.shields.io/badge/2612.34622-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.34622) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://3d-models.hunyuan.tencent.com/world/) [![Demo](https://img.shields.io/badge/Demo-ea580c?style=flat-square)](https://3d.hunyuan.tencent.com/sceneTo3D) |
-| **World Labs — Atlas** | a 14B multimodal autoregressive diffusion world model unifying 3D reconstruction and generative view synthesis across camera-controlled video and spatial contexts | [![arXiv](https://img.shields.io/badge/2612.12474-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12474) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://worldlabs.ai/blog/atlas-paper) [![Access](https://img.shields.io/badge/Access-ea580c?style=flat-square)](https://www.worldlabs.ai/blog/atlas) |
-| **MiniMax AI — MiniMax H3** | an open general-purpose multimodal video system supporting text, image, video, and audio context with native audio-video generation (adjacent video foundation) | [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://www.minimax.io/blog/minimax-h3) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/MiniMax-AI/MiniMax-H3) [![Demo](https://img.shields.io/badge/Demo-ea580c?style=flat-square)](https://hailuoai.video/) |
-| **Tencent Hunyuan — HY-World 2.0** | an open multimodal family for reconstructing, generating, and simulating 3D worlds from text, images, and video | [![arXiv](https://img.shields.io/badge/2604.14268-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.14268) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/Tencent-Hunyuan/HY-World-2.0) |
-| **NVIDIA — Lyra 2.0** | an explorable-world system that generates long, camera-controlled, 3D-consistent video and converts it into 3DGS or meshes | [![arXiv](https://img.shields.io/badge/2604.13036-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.13036) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://nv-tlabs.github.io/Project-Lyra/) |
-| **Robbyant — LingBot-World** | an open real-time interactive video world model with minute-level memory and sub-second response | [![arXiv](https://img.shields.io/badge/2601.20540-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2601.20540) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/Robbyant/lingbot-world) |
-| **Shanghai AI Laboratory — Yume-1.5** | an open text- and image-conditioned interactive world foundation model with long-context generation, streaming acceleration, and keyboard control | [![arXiv](https://img.shields.io/badge/2512.22096-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.22096) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://stdstu12.github.io/YUME-Project/) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/stdstu12/YUME) |
+| **World Labs: Martel** | a persistent 3D world generator extending Atlas to turn a single image into large-scale explicit 3D Gaussians or PBR meshes (80 m blocks) with layout tiling and 3D outpainting | [![arXiv](https://img.shields.io/badge/2612.35454-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.35454) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://worldlabs.ai/blog/martel) |
+| **Tencent Hunyuan: Hy-World 3** | a multimodal world model advancing HY-World 2.0 toward high-resolution, large-scale, and coding-agent-editable 3D world generation through unified generator, reconstructor, and composer modules | [![arXiv](https://img.shields.io/badge/2612.34622-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.34622) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://3d-models.hunyuan.tencent.com/world/) [![Demo](https://img.shields.io/badge/Demo-ea580c?style=flat-square)](https://3d.hunyuan.tencent.com/sceneTo3D) |
+| **World Labs: Atlas** | a 14B multimodal autoregressive diffusion world model unifying 3D reconstruction and generative view synthesis across camera-controlled video and spatial contexts | [![arXiv](https://img.shields.io/badge/2612.12474-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12474) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://worldlabs.ai/blog/atlas-paper) [![Access](https://img.shields.io/badge/Access-ea580c?style=flat-square)](https://www.worldlabs.ai/blog/atlas) |
+| **MiniMax AI: MiniMax H3** | an open general-purpose multimodal video system supporting text, image, video, and audio context with native audio-video generation (adjacent video foundation) | [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://www.minimax.io/blog/minimax-h3) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/MiniMax-AI/MiniMax-H3) [![Demo](https://img.shields.io/badge/Demo-ea580c?style=flat-square)](https://hailuoai.video/) |
+| **Tencent Hunyuan: HY-World 2.0** | an open multimodal family for reconstructing, generating, and simulating 3D worlds from text, images, and video | [![arXiv](https://img.shields.io/badge/2604.14268-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.14268) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/Tencent-Hunyuan/HY-World-2.0) |
+| **NVIDIA: Lyra 2.0** | an explorable-world system that generates long, camera-controlled, 3D-consistent video and converts it into 3DGS or meshes | [![arXiv](https://img.shields.io/badge/2604.13036-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.13036) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://nv-tlabs.github.io/Project-Lyra/) |
+| **Robbyant: LingBot-World** | an open real-time interactive video world model with minute-level memory and sub-second response | [![arXiv](https://img.shields.io/badge/2601.20540-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2601.20540) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/Robbyant/lingbot-world) |
+| **Shanghai AI Laboratory: Yume-1.5** | an open text- and image-conditioned interactive world foundation model with long-context generation, streaming acceleration, and keyboard control | [![arXiv](https://img.shields.io/badge/2512.22096-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.22096) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://stdstu12.github.io/YUME-Project/) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/stdstu12/YUME) |
 
 ---
 
@@ -66,9 +66,9 @@ Each core paper is placed **once** under its primary output paradigm, then group
 
 | Route | Paradigm | Core Sub-Directions |
 | :--- | :--- | :--- |
-| **1. 🎥 Spatial Video Generation** | `Geometry / Memory → Video` | Spatial Memory & Persistent Worlds · Geometry & Camera Control · Sparse / 360° / 4D Rerendering |
-| **2. 🏗️ Generative 3D / 4D Reconstruction** | `Generation → Explicit 3D/4D` | Multi-View & Video-Prior Recon. · Native & Feed-Forward Recon. · Generative Refinement of 3D Renders |
-| **3. 🤖 Agentic World Generation** | `Agent / Code ⇄ 3D & Video` | Agentic Video & Tool Planning · Agentic 3D Synthesis & Editing · Code-to-Video & Programmatic Worlds |
+| **1. 🎥 Spatial Video Generation** | `Geometry / Memory to Video` | Spatial Memory & Persistent Worlds, Geometry & Camera Control, Sparse / 360° / 4D Rerendering |
+| **2. 🏗️ Generative 3D / 4D Reconstruction** | `Generation to Explicit 3D/4D` | Multi-View & Video-Prior Recon., Native & Feed-Forward Recon., Generative Refinement of 3D Renders |
+| **3. 🤖 Agentic World Generation** | `Agent / Code with 3D & Video` | Agentic Video & Tool Planning, Agentic 3D Synthesis & Editing, Code-to-Video & Programmatic Worlds |
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/yihangtao/Awesome-Spatial-Video-Generation@main/assets/taxonomy-v2.png" alt="Three technical routes of spatial video and world generation" width="100%">
@@ -288,7 +288,7 @@ Each core paper is placed **once** under its primary output paradigm, then group
 
 | Date / Venue | Method | Paper Title | Links |
 | :--- | :--- | :--- | :--- |
-| `2026-12` | **World Labs — Atlas** | Atlas: Autoregressive View Synthesis from Reconstruction to Generation | [![arXiv](https://img.shields.io/badge/2612.12474-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12474) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://worldlabs.ai/blog/atlas-paper) [![Access](https://img.shields.io/badge/Access-ea580c?style=flat-square)](https://www.worldlabs.ai/blog/atlas) |
+| `2026-12` | **Atlas (World Labs)** | Atlas: Autoregressive View Synthesis from Reconstruction to Generation | [![arXiv](https://img.shields.io/badge/2612.12474-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12474) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://worldlabs.ai/blog/atlas-paper) [![Access](https://img.shields.io/badge/Access-ea580c?style=flat-square)](https://www.worldlabs.ai/blog/atlas) |
 | `2026-08` | **JoyAI-Echo-1.5** | Long-Horizon Audio-Visual Generation for Persistent Stories and Interactive Worlds | [![arXiv](https://img.shields.io/badge/2608.23383-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.23383) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://echo-team-joy-future-academy-jd.github.io/Echo-1.5-Page/) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/jd-opensource/JoyAI-Echo) |
 | `2026` | **MiniMax H3** | MiniMax H3: An Open Model Breaking the Boundaries Between Tasks and Modalities | [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://www.minimax.io/blog/minimax-h3) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/MiniMax-AI/MiniMax-H3) [![Demo](https://img.shields.io/badge/Demo-ea580c?style=flat-square)](https://hailuoai.video/) |
 | `2026-07` | **SANA-Video 2.0** | SANA-Video 2.0: Hybrid Linear Attention with Attention Residuals for Efficient Video Generation | [![arXiv](https://img.shields.io/badge/2607.21553-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.21553) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://nvlabs.github.io/Sana/Video2) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/NVlabs/Sana) |
@@ -302,7 +302,7 @@ Each core paper is placed **once** under its primary output paradigm, then group
 | `2026-01` | **LTX-2** | LTX-2: Efficient Joint Audio-Visual Foundation Model | [![arXiv](https://img.shields.io/badge/2601.03233-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2601.03233) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://ltx.io/model/ltx-2) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/Lightricks/LTX-2) |
 | `2025-12` | ⭐️ **Yume-1.5** | Yume-1.5: A Text-Controlled Interactive World Generation Model | [![arXiv](https://img.shields.io/badge/2512.22096-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.22096) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://stdstu12.github.io/YUME-Project/) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/stdstu12/YUME) |
 | `2025-11` | **Cosmos-Predict2.5** | World Simulation with Video Foundation Models for Physical AI | [![arXiv](https://img.shields.io/badge/2511.00062-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2511.00062) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/nvidia-cosmos/cosmos-predict2.5) |
-| `2026` | **Google DeepMind — Genie 3** | Genie 3: A new frontier for world models | [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) [![Demo](https://img.shields.io/badge/Demo-ea580c?style=flat-square)](https://deepmind.google/models/genie/) |
+| `2026` | **Genie 3 (Google DeepMind)** | Genie 3: A new frontier for world models | [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) [![Demo](https://img.shields.io/badge/Demo-ea580c?style=flat-square)](https://deepmind.google/models/genie/) |
 | `2025-03` | **Wan** | Wan: Open and Advanced Large-Scale Video Generative Models | [![arXiv](https://img.shields.io/badge/2503.20314-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2503.20314) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/Wan-Video/Wan2.1) |
 | `2025-01` | **Cosmos** | Cosmos World Foundation Model Platform for Physical AI | [![arXiv](https://img.shields.io/badge/2501.03575-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2501.03575) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/nvidia/cosmos) |
 | `2024-12` | **HunyuanVideo** | HunyuanVideo: A Systematic Framework For Large Video Generative Models | [![arXiv](https://img.shields.io/badge/2412.03603-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2412.03603) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/Tencent-Hunyuan/HunyuanVideo) |
@@ -369,4 +369,4 @@ Each core paper is placed **once** under its primary output paradigm, then group
 
 ## Contributing & Acknowledgements
 
-Contributions of papers, benchmarks, code releases, and project pages are very welcome — please see [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md). Inspired by [Awesome World Models](https://github.com/knightnemo/Awesome-World-Models).
+Contributions of papers, benchmarks, code releases, and project pages are very welcome. Please see [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md). Inspired by [Awesome World Models](https://github.com/knightnemo/Awesome-World-Models).
