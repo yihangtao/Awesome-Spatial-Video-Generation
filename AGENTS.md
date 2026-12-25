@@ -52,16 +52,24 @@ Use this placement test in order:
 
 ## Required Source Verification
 
-Verify every factual field from primary sources (official proceedings, arXiv abstract page & v1 date, official project page, or author GitHub repository). Never fabricate titles, acronyms, venues, dates, or URLs. Only add a Venue badge when acceptance is explicitly verified on a primary source.
+Verify every factual field from primary sources (official proceedings, arXiv abstract page and v1 date, official project page, or author GitHub repository). Never fabricate titles, acronyms, venues, dates, or URLs. Only add a Venue badge when acceptance is explicitly verified on a primary source.
+
+## Pre-Commit Venue Audit
+
+Before every commit or pull request to this repository, check untagged papers (both newly added papers and existing entries without a Venue badge) for newly published conference or journal acceptances:
+1. Run `python3 ~/AgentHub/scripts/check_paper_venues.py README.md` to scan official arXiv metadata (`comment` and `journal_ref`), OpenAlex and Crossref proceedings DOIs, and official project page banners.
+2. Manually inspect the primary-source evidence for each candidate (ignoring citations to other papers on project pages) and add the verified Venue badge (`#6d28d9`, `flat-square`) linked to the official proceedings, DOI, OpenReview, arXiv, or project page URL.
 
 ## Ordering & Format Rules
 
 - Within every subsection table, order rows **newest-first by arXiv v1 submission date** (or first official public release date if no arXiv). Never use a later revision date to move a paper upward.
-- Use one 4-column Markdown table row per paper (`| Date / Venue | Method | Paper Title | Links |`) with compact `flat-square` badges in order `arXiv`, `Web`, `Code` (omit unavailable badges):
+- Use one compact 3-column Markdown table row per paper (`| Date | Paper | Links |`) with compact `flat-square` badges in order `arXiv`, `Web`, `Code` (omit unavailable badges), deduplicating the method prefix in the `Paper` column:
 
 ```markdown
-| `2026-12` [![ICLR 2027](https://img.shields.io/badge/ICLR%202027-6d28d9?style=flat-square)](official venue URL) | **Method** | Exact Full Paper Title | [![arXiv](https://img.shields.io/badge/2612.NNNNN-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.NNNNN) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](official project URL) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](official code URL) |
+| `2026-12` [![ICLR 2027](https://img.shields.io/badge/ICLR%202027-6d28d9?style=flat-square)](official venue URL) | **Method:** Exact Remaining Paper Title | [![arXiv](https://img.shields.io/badge/2612.NNNNN-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.NNNNN) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](official project URL) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](official code URL) |
 ```
+
+- **Scalable Folding Rule:** Keep the top 6 newest papers visible in every subsection table. When a subsection has more than 8 papers, fold the older rows inside a native `<details><summary>Show N earlier papers (YYYY to YYYY)</summary>...</details>` block (do not rely on inline CSS scrollboxes, as GitHub strips inline `style` attributes) and keep the total count in the subsection heading `(N)`.
 
 - Do not add ⭐️ without explicit maintainer direction.
 - **Punctuation & Style Rule:** Avoid decorative or special punctuation in repository Markdown prose, including middle-dot separators, semicolons, em/en dashes, curly quotes, and Unicode arrows. Use standard ASCII punctuation (commas, colons, periods, parentheses, and `|` for navigation bars) instead.
