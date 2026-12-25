@@ -1,57 +1,35 @@
 # Contributing
 
-Thank you for helping improve **Awesome Spatial Video Generation**. Papers, code releases, project pages, corrected venue information, and constructive taxonomy suggestions are welcome.
+Thank you for helping improve **Awesome Spatial Video & World Generation**. Papers, public benchmarks, datasets, code releases, and project pages are very welcome.
 
-## Inclusion checklist
+## Inclusion Checklist
 
 A submission should satisfy the following:
+- It belongs to one of the **three technical routes** (**Spatial Video Generation**, **Generative 3D / 4D Reconstruction**, or **Agentic World Generation**), or to **Foundation Models**, **Benchmarks & Datasets**, or **Surveys**.
+- A primary source (arXiv, proceedings, official project page, or author GitHub repository) is publicly accessible.
+- Metadata (exact title, official method name, arXiv v1 date, verified venue, links) is factual and verified.
 
-- It is a research paper, technical report, or clearly documented research system.
-- It couples generation with implicit or explicit 3D/4D reasoning.
-- Geometry affects generation, or a generative prior affects reconstruction, through conditioning, memory, denoising, supervision, optimization, repair, or a shared representation.
-- A primary source is publicly accessible.
-- The description and metadata are factual and concise.
+## Choose One Primary Route & Mechanism
 
-Pure video generation, conventional dense-view reconstruction without a generative component, standalone camera control, standalone geometry estimation, generic image enhancement detached from a 3D scene, and benchmark-only papers are outside the core taxonomy.
+List each core paper once under its headline deliverable:
 
-## Choose one primary category
+1. **Spatial Video Generation:**
+   - *Spatial Memory & Persistent World Models*
+   - *Geometry & Camera-Controlled Video Generation*
+   - *Sparse-View, 360° & 4D Video Rerendering*
+2. **Generative 3D / 4D Reconstruction:**
+   - *Multi-View & Video-Prior 3D / 4D Reconstruction*
+   - *Native & Feed-Forward World Reconstruction*
+   - *Generative Refinement of 3D Renderings*
+3. **Agentic World Generation:**
+   - *Agentic Video & Tool-Augmented World Models*
+   - *Agentic 3D Scene Synthesis & Editing*
+   - *Code-to-Video & Programmatic World Models*
 
-Please classify a work by the **direction of information flow, primary output, and central optimization object**, and add it only once:
-
-- **3D-Guided Video Generation:** geometry or reconstruction constrains an image/video generator through a 3D latent, proxy, depth, correspondence, memory, denoising signal, or geometric reward. The headline output is a spatially consistent video or novel-view sequence.
-- **Generation-Guided 3D Reconstruction:** an image/video generative prior supplies missing observations, optimization guidance, self-distillation targets, or a generative decoder. The headline output is a reusable explicit or queryable 3D/4D representation.
-- **Generative Refinement of 3D Reconstructions:** a generative model operates on renderings or buffers from an already reconstructed scene to repair artifacts, restore detail, or complete under-observed regions.
-
-When a method spans multiple capabilities, choose the category that best matches the headline deliverable and explain the other capabilities in the pull request.
-
-Within that category, use an existing, shortest applicable input heading: **Text**, **Text / Image**, **Single Image**, **Sparse Images**, **Video**, **Text / Multimodal**, or **Reconstructed Renderings**. Classify by the inputs available at inference time, not by training data or internally generated frames. Do not duplicate a paper across input headings.
-
-## Entry format
-
-Follow the badge-based style used throughout the README:
+## Entry Format
 
 ```markdown
-- **Method**, "Full Paper Title". [![CVPR 2026](https://img.shields.io/badge/CVPR-2026-6f42c1.svg)](official venue URL) [![arXiv](https://img.shields.io/badge/arXiv-YYMM.NNNNN-b31b1b.svg)](arXiv URL) [![Website](https://img.shields.io/badge/Website-Link-blue)](project URL) [![Code](https://img.shields.io/badge/Code-GitHub-green)](code URL)
+- **Method**, "Exact Full Paper Title". [![CVPR 2026](https://img.shields.io/badge/CVPR-2026-6f42c1.svg)](official venue URL) [![arXiv](https://img.shields.io/badge/arXiv-YYMM.NNNNN-b31b1b.svg)](https://arxiv.org/abs/YYMM.NNNNN) [![Website](https://img.shields.io/badge/Website-Link-blue)](project URL) [![Code](https://img.shields.io/badge/Code-GitHub-green)](code URL)
 ```
 
-- Add a venue badge only after acceptance or publication can be verified through an official conference, proceedings, project, or author page.
-- Omit badges for resources that do not exist.
-- Prefer arXiv, official proceedings, official project pages, and author repositories.
-- Do not link to generated summaries when a primary source is available.
-- Use the authors' official method name and capitalization. Check the paper title first, then the abstract, project page, code repository, and BibTeX. If no method name exists, use a concise descriptive label without inventing an acronym.
-- Keep the quoted paper title exact, including any method-name prefix used in the title.
-- Order entries within every subsection by first public release date, newest first. Use the arXiv v1 date when available, otherwise the official release or publication date. Do not sort by revision date.
-- Reserve ⭐️ for established, high-impact work with strong evidence of community adoption, such as substantial GitHub activity, broad downstream reuse, or field-shaping influence. Do not star a paper merely because it is recent or technically representative.
-
-## Pull request checklist
-
-- [ ] The paper is in scope.
-- [ ] It appears in exactly one primary category.
-- [ ] Its subsection reflects the method's inference-time input regime.
-- [ ] The official method name, exact title, arXiv identifier, first-release date, venue, and links have been checked against primary sources.
-- [ ] The venue badge links to a source that verifies the venue.
-- [ ] The entry is positioned in reverse chronological order within its subsection.
-- [ ] The pull request briefly explains how generation and 3D/4D reasoning interact.
-- [ ] Existing Markdown layout and badge order are preserved.
-
-Automated contributors must also follow [AGENTS.md](AGENTS.md).
+Order entries newest-first by arXiv v1 / first release date. Reserve ⭐️ for established, widely adopted landmark works. Automated contributors must also follow [AGENTS.md](AGENTS.md).
