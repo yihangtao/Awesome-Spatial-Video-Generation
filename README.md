@@ -12,7 +12,7 @@
 *Organized by technical route & mechanism · Newest-first by arXiv v1 release date · Updated daily.*
 
 <p align="center">
-  <img src="assets/hero-v2.jpg" alt="Camera views, 3D layouts, spatial video trajectories, and 3D Gaussians converging into a coherent world" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/yihangtao/Awesome-Spatial-Video-Generation@main/assets/hero-v2.jpg" alt="Camera views, 3D layouts, spatial video trajectories, and 3D Gaussians converging into a coherent world" width="100%">
 </p>
 
 <p>
@@ -71,7 +71,7 @@ Each core paper is placed **once** under its primary output paradigm, then group
 | **3. 🤖 Agentic World Generation** | `Agent / Code ⇄ 3D & Video` | Agentic Video & Tool Planning · Agentic 3D Synthesis & Editing · Code-to-Video & Programmatic Worlds |
 
 <p align="center">
-  <img src="assets/taxonomy-v2.png" alt="Three technical routes of spatial video and world generation" width="100%">
+  <img src="https://cdn.jsdelivr.net/gh/yihangtao/Awesome-Spatial-Video-Generation@main/assets/taxonomy-v2.png" alt="Three technical routes of spatial video and world generation" width="100%">
 </p>
 
 ---
