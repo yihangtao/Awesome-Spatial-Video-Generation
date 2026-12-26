@@ -397,22 +397,23 @@ Each core paper is placed **once** under its primary output paradigm, then group
 
 ## 📊 Benchmarks & Datasets
 
-### Public Benchmarks (10)
+### Public Benchmarks (11)
 
 | Date | Paper | Links |
 | :--- | :--- | :--- |
 | `2026-12` [![ICLR 2027](https://img.shields.io/badge/ICLR%202027-6d28d9?style=flat-square)](https://arxiv.org/abs/2612.32905) | **MTS-Bench:** Mind the Space: Benchmarking Spatial State Evolution in Video World Models | [![arXiv](https://img.shields.io/badge/2612.32905-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.32905) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://mts-bench.github.io/) |
+| `2026-12` | **WorldAtlas:** A Unified Large-Scale Benchmark for World Generation toward World Intelligence | [![arXiv](https://img.shields.io/badge/2612.29238-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.29238) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://openenvision.org/WorldAtlas) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/OpenEnvision/WorldAtlas) |
 | `2026-12` | **AgentReconArena:** Benchmarking VLM Agents on 3D Reconstruction | [![arXiv](https://img.shields.io/badge/2612.15179-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.15179) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://agentreconarena.github.io/) |
 | `2026-03` | **Omni-WorldBench:** Towards a Comprehensive Interaction-Centric Evaluation for World Models | [![arXiv](https://img.shields.io/badge/2603.22212-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2603.22212) |
 | `2026-03` [![ECCV 2026](https://img.shields.io/badge/ECCV%202026-6d28d9?style=flat-square)](https://doi.org/10.1007/978-3-032-37258-1_8) | **STEVO-Bench:** Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models | [![arXiv](https://img.shields.io/badge/2603.13215-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2603.13215) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://glab-caltech.github.io/STEVOBench/) |
 | `2026-02` | **MIND:** Benchmarking Memory Consistency and Action Control in World Models | [![arXiv](https://img.shields.io/badge/2602.08025-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2602.08025) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/CSU-JPG/MIND) |
-| `2026-01` | **WorldBench:** Benchmarking Physical Understanding of World Models by Isolating Physics Concepts | [![arXiv](https://img.shields.io/badge/2601.21282-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2601.21282) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://world-bench.github.io/) |
 
 <details>
-<summary>Show 4 earlier papers (2024 to 2025)</summary>
+<summary>Show 5 earlier papers (2024 to 2026)</summary>
 
 | Date | Paper | Links |
 | :--- | :--- | :--- |
+| `2026-01` | **WorldBench:** Benchmarking Physical Understanding of World Models by Isolating Physics Concepts | [![arXiv](https://img.shields.io/badge/2601.21282-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2601.21282) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://world-bench.github.io/) |
 | `2025-11` [![CVPR 2026](https://img.shields.io/badge/CVPR%202026-6d28d9?style=flat-square)](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_4DWorldBench_A_Comprehensive_Evaluation_Framework_for_3D4D_World_Generation_Models_CVPR_2026_paper.html) | **4DWorldBench:** A Comprehensive Evaluation Framework for 3D/4D World Generation Models | [![arXiv](https://img.shields.io/badge/2511.19836-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2511.19836) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://yeppp27.github.io/4DWorldBench.github.io/) |
 | `2025-10` [![ICLR 2026](https://img.shields.io/badge/ICLR%202026-6d28d9?style=flat-square)](https://openreview.net/forum?id=yDmb7xAfeb) | **World-in-World:** World Models in a Closed-Loop World | [![arXiv](https://img.shields.io/badge/2510.18135-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2510.18135) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://world-in-world.github.io/) [![Code](https://img.shields.io/badge/Code-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/World-In-World/world-in-world) |
 | `2025-04` [![ICCV 2025](https://img.shields.io/badge/ICCV%202025-6d28d9?style=flat-square)](https://arxiv.org/abs/2504.00983) | ⭐️ **WorldScore:** A Unified Evaluation Benchmark for World Generation | [![arXiv](https://img.shields.io/badge/2504.00983-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2504.00983) [![Web](https://img.shields.io/badge/Web-2563eb?style=flat-square)](https://haoyi-duan.github.io/WorldScore/) |
